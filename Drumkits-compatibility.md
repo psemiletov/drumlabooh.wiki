@@ -1,7 +1,7 @@
-AVL-BlackPearl-5-1.1 Hydrogen version - strange clicks sometimes
+BLONDE_BOP_SFZ - strange clicks sometimes
 
-AVL-RedZep-5-1.1 Hydrogen version - the same
+AVL-BlackPearl-5-1.1 Hydrogen version - fine
 
-BLONDE_BOP_SFZ - the same
+AVL-RedZep-5-1.1 Hydrogen version - fin
 
-//other multi-layered kits plays fine, so what is diferrent in AVL kit's settings or samples?
+//other multi-layered kits plays fine
