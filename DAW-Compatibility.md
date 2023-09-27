@@ -1,7 +1,11 @@
 ## Linux
 
-Reaper - OK
+Reaper - VSTi (OK), LV2 (no instrument parameters automation!)
 
-Ardour - OK
+Ardour - LV2 (OK)
 
-Muse4 - OK
+Muse4 -  LV2 (OK)
+
+## Windows
+
+Reaper - VSTi (OK)
