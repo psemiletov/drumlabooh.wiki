@@ -8,6 +8,8 @@ Muse4 -  LV2 (OK)
 
 Qtractor - LV2 (OK), VSTi (OK)
 
+Bitwig - LV2 (OK)
+
 ## Windows
 
 Reaper - VSTi (OK)
