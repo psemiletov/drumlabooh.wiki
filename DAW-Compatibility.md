@@ -2,7 +2,7 @@
 
 Reaper - VSTi (OK), LV2 (no instrument parameters automation!)
 
-Ardour - LV2 (OK)
+Ardour (X11, Wayland) - LV2 (OK)
 
 Muse4 (X11) -  LV2 (OK)
 
