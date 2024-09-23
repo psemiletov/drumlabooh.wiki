@@ -8,3 +8,9 @@
 
 ![v5 0-1-small](https://github.com/user-attachments/assets/eaf72878-3ff4-4d6d-af8f-a23968bb8dac)
 5.0.0 with Sixties kit - SMALL SIZE WINDOW
+
+![v6 0](https://github.com/user-attachments/assets/dbd87b45-9dc1-495e-a396-d1b13c7e85a3)
+6.0.0
+
+![v6 0-small](https://github.com/user-attachments/assets/b990f101-e171-4f37-8ca7-28b1551f3e6c)
+6.0.0 small
