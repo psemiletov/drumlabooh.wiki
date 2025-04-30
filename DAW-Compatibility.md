@@ -1,16 +1,17 @@
 ## Linux
 
-Reaper - VSTi (OK), LV2 (no instrument parameters automation!)
+Reaper (X11, Wayland) - VSTi stereo (OK), VSTi multi (OK), LV2 (no instrument parameters automation!)
 
-Ardour (X11, Wayland) - LV2 (OK)
+Ardour (X11, Wayland) - LV2 stereo (OK), LV2 multi (OK). VST stereo (OK), VST multi (NO)
+Zythhm (Wayland) - VST stereo (OK), VST multi (OK)
 
 Mixbus (Fedora, X/W?) - OK
 
-Muse4 (X11) -  LV2 (OK)
+Muse4 (X11) - LV2 (OK)
 
-Muse4 (Wayland) -  LV2 (CRASH)
+Muse4 (Wayland) - LV2 (CRASH)
 
-Qtractor - LV2 (OK), VSTi (OK)
+Qtractor - LV2 stereo (OK), VSTi stereo (OK)
 
 Bitwig - LV2 (OK)
 
