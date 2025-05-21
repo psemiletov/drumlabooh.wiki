@@ -19,6 +19,8 @@ Bitwig - LV2 (OK)
 
 ## Windows 7 64 bit
 
+Ableton Live 9 Suite - does not see the plugins
+
 FL Studio 2024 - VST3i (at least loaded, but not sound at Trial version)
 
 Reaper - VST3i (OK)
