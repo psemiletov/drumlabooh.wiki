@@ -13,6 +13,8 @@ Muse4 (Wayland) - LV2 (CRASH)
 
 Qtractor - LV2 stereo (OK), VSTi stereo (OK)
 
+Zrythm - 
+
 Bitwig - LV2 (OK)
 
 ## Windows 7 64 bit
