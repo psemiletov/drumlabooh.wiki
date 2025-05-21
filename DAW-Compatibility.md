@@ -15,6 +15,6 @@ Qtractor - LV2 stereo (OK), VSTi stereo (OK)
 
 Bitwig - LV2 (OK)
 
-## Windows
+## Windows 7 64 bit
 
-Reaper - VSTi (OK)
+Reaper - VST3i (OK)
