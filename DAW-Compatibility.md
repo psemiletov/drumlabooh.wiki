@@ -27,8 +27,8 @@ Reaper - VST3i (OK)
 
 ## Windows 10 64 bit
 
-Bitwig Studio 5.2 - VST3i (plays started from C1)
+Bitwig Studio 5.2 - VST3i Stereo (plays started from C1)
 
-Cakewalk Sonar 2025.02 - VST3i (OK, notes started from C3)
+Cakewalk Sonar 2025.02 - VST3i Stereo(OK, notes started from C3)
 
-Cubase 14 - VSTi (OK)
+Cubase 14 - VSTi Stereo (OK, notes started from C1)
