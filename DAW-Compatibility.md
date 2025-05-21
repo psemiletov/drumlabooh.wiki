@@ -24,3 +24,7 @@ Ableton Live 9 Suite - does not see the plugins
 FL Studio 2024 - VST3i (at least loaded, but not sound at Trial version)
 
 Reaper - VST3i (OK)
+
+## Windows 10 64 bit
+
+Cakewalk Sonar 2025.02 - VST3i (OK, notes started from C3)
