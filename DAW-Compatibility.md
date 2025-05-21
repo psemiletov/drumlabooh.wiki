@@ -19,4 +19,6 @@ Bitwig - LV2 (OK)
 
 ## Windows 7 64 bit
 
+FL Studio 2024 - VST3i (at least loaded at play at Trial version)
+
 Reaper - VST3i (OK)
