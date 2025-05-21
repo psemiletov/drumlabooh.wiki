@@ -27,6 +27,6 @@ Reaper - VST3i (OK)
 
 ## Windows 10 64 bit
 
-Bitwig Studio 5.2 - VST3i (loads)
+Bitwig Studio 5.2 - VST3i (plays started from C1)
 
 Cakewalk Sonar 2025.02 - VST3i (OK, notes started from C3)
