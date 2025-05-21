@@ -30,3 +30,5 @@ Reaper - VST3i (OK)
 Bitwig Studio 5.2 - VST3i (plays started from C1)
 
 Cakewalk Sonar 2025.02 - VST3i (OK, notes started from C3)
+
+Cubase 14 - VSTi (OK)
