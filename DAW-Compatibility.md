@@ -21,14 +21,16 @@ Bitwig - LV2 (OK)
 
 Ableton Live 9 Suite - does not see the plugins
 
-FL Studio 2024 - VST3i (at least loaded, but not sound at Trial version)
+FL Studio 2024 - VST3i (loaded, freeze on draw notes at piano roll)
 
 Reaper - VST3i (OK)
 
 ## Windows 10 64 bit
 
-Bitwig Studio 5.2 - VST3i Stereo (plays started from C1 at pianoroll)
+Bitwig Studio 5.2 - VST3i Stereo (OK, plays started from C1 at pianoroll)
 
 Cakewalk Sonar 2025.02 - VST3i Stereo(OK, notes started from C3 at pianoroll)
 
 Cubase 14 - VSTi Stereo (OK, notes started from C1 at pianoroll)
+
+FL Studio 2024 - VST3i (loaded, freeze on draw notes at piano roll)
