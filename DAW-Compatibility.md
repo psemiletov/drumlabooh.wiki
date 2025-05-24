@@ -21,7 +21,7 @@ Bitwig - LV2 (OK)
 
 Ableton Live 9 Suite - does not see the plugins
 
-FL Studio 2024 - VST3i (loaded, freeze on draw notes at piano roll)
+FL Studio 2024 - VST3i stereo (loaded, freeze on draw notes at piano roll at C3 or higher)
 
 Reaper - VST3i stereo (OK), VST3i multi (OK)
 
