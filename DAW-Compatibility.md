@@ -19,7 +19,7 @@ Bitwig - LV2 (OK) //start from C1 on pianoroll
 
 ## Windows 7 64 bit
 
-Ableton Live 9 Suite - does not see the plugins
+Ableton Live 9 Suite - does not see any plugins
 
 FL Studio 2024 - VST3i stereo (loaded, freeze on draw notes at piano roll at C3 or higher)
 
