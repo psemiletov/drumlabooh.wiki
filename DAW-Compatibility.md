@@ -15,7 +15,7 @@ Qtractor - LV2 stereo (OK), VSTi stereo (OK)
 
 Zrythm - 
 
-Bitwig - LV2 (OK)
+Bitwig - LV2 (OK) //start from C1 on pianoroll
 
 ## Windows 7 64 bit
 
