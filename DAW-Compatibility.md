@@ -21,7 +21,7 @@ Bitwig - LV2 (OK) //start from C1 on pianoroll
 
 Ableton Live 9 Suite - does not see any plugins
 
-FL Studio 2024 - VST3i stereo (loaded, freeze on draw notes at piano roll at C3 or higher)
+FL Studio 2024 - VST3i Stereo (OK, 9.1.0, start from C3 at piano roll), VST3i Multi (load and play)
 
 Reaper - VST3i stereo (OK), VST3i multi (OK)
 
@@ -29,10 +29,10 @@ Reaper - VST3i stereo (OK), VST3i multi (OK)
 
 Bitwig Studio 5.2 - VST3i Stereo (OK, plays started from C1 at pianoroll)
 
-Cakewalk Sonar 2025.02 - VST3i Stereo(OK, notes started from C3 at pianoroll)
+Cakewalk Sonar 2025.02 - VST3i Stereo(OK, notes started from C3 at pianoroll), VST3i Multi (OK)
 
-Cubase 14 - VSTi Stereo (OK, notes started from C1 at pianoroll)
+Cubase 14 - VSTi Stereo (OK, notes started from C1 at pianoroll), VST3i Multi (OK)
 
-FL Studio 2024 - VST3i Stereo (OK, 9.1.0, start from C3 at piano roll), VST3i Multi (Crash)
+FL Studio 2024 - VST3i Stereo (OK, 9.1.0, start from C3 at piano roll), VST3i Multi (load and play)
 
 Studio One Pro 7.1 - VST3i Stereo (start from C1 at piano roll)
