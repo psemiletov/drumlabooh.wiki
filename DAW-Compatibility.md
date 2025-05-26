@@ -34,3 +34,5 @@ Cakewalk Sonar 2025.02 - VST3i Stereo(OK, notes started from C3 at pianoroll)
 Cubase 14 - VSTi Stereo (OK, notes started from C1 at pianoroll)
 
 FL Studio 2024 - VST3i (9.1.0, start from C3 at piano roll)
+
+Studio One Pro 7.1 - VST3i (start from C1 at piano roll)
