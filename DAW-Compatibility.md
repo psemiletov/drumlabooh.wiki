@@ -3,21 +3,12 @@
 | DAW    | VST3i  | VST3i multi| LV2 | LV2 multi |
 | -------- | ------- | ------- | ------- | ------- |
 | Reaper (X11, Wayland) | OK | OK | OK (No automation!) | OK |             
-
-Ardour (X11, Wayland) - LV2 stereo (OK), LV2 multi (OK). VST stereo (OK), VST multi (NO)
-Zythhm (Wayland) - VST stereo (OK), VST multi (OK)
-
-Mixbus (Fedora, X/W?) - OK
-
-Muse4 (X11) - LV2 (OK)
-
-Muse4 (Wayland) - LV2 (CRASH)
-
-Qtractor - LV2 stereo (OK), VSTi stereo (OK)
-
-Zrythm - 
-
-Bitwig - LV2 (OK) //start from C1 on pianoroll
+| Ardour (X11, Wayland) | OK | OK | OK | OK | 
+| Mixbus (Fedora, X/W?) | OK | ? | ? | ? |
+| Muse4 (X11) | ? | ? | OK | ? |
+| Muse4 (Wayland) | ? | ? | ? | ? |
+| Qtractor | OK | ? | OK | ? |
+| Bitwig - LV2 (OK) | ? | OK | OK | //start from C1 on pianoroll
 
 ## Windows 7 64 bit
 
