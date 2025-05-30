@@ -3,7 +3,7 @@
 | DAW    | VST3i  | VST3i multi| LV2 | LV2 multi |
 | -------- | ------- | ------- | ------- | ------- |
 
-|Reaper (X11, Wayland) | OK | OK | OK (No automation!) | OK |             
+| Reaper (X11, Wayland) | OK | OK | OK (No automation!) | OK |             
 
 Ardour (X11, Wayland) - LV2 stereo (OK), LV2 multi (OK). VST stereo (OK), VST multi (NO)
 Zythhm (Wayland) - VST stereo (OK), VST multi (OK)
