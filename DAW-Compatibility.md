@@ -1,6 +1,6 @@
 ## Linux
 
-| DAW    | VST3i  | VST3i multi| LV2 | LV2 multi | First note |
+| DAW    | VST3i  | VST3i multi| LV2 | LV2 multi | First note (at Pianoroll) |
 | -------- | ------- | ------- | ------- | ------- | ------- |
 | Reaper (X11, Wayland) | OK | OK | OK (No automation!) | OK | |             
 | Ardour (X11, Wayland) | OK | OK | OK | OK | |
