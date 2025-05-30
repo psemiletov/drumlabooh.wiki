@@ -1,5 +1,8 @@
 ## Linux
 
+| DAW    | VST3i  | VST3i multi| LV2 | LV2 multi|
+| -------- | ------- | ------- | ------- | ------- |
+
 Reaper (X11, Wayland) - VSTi stereo (OK), VSTi multi (OK), LV2 (no instrument parameters automation!)
 
 Ardour (X11, Wayland) - LV2 stereo (OK), LV2 multi (OK). VST stereo (OK), VST multi (NO)
