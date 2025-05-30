@@ -12,11 +12,10 @@
 
 ## Windows 7 64 bit
 
-Ableton Live 9 Suite - does not see any plugins
-
-FL Studio 2024 - VST3i Stereo (OK, 9.1.0, start from C3 at piano roll), VST3i Multi (load and play)
-
-Reaper - VST3i stereo (OK), VST3i multi (OK)
+| DAW    | VST3i  | VST3i multi| First note |
+| -------- | ------- | -------  ------- |
+|FL Studio 2024 | OK | OK | C3 at piano roll |
+| Reaper | OK | OK | C3 at piano roll|
 
 ## Windows 10 64 bit
 
