@@ -3,3 +3,10 @@
 | Drumlabooh | 36 | 128 | YES | YES | YES |
 | Hydrogen | ? | 16 | YES | NO | NO |
 | SFZ | ? | ? | YES | NO | YES |
+
+How Drumlabooh support features of drumkit formats:
+
+
+| | Drumlabooh | Hydrogen | SFZ | 
+| -------- | ------- | ------- | 
+| Max instruments  |
