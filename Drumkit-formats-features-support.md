@@ -8,5 +8,5 @@ How Drumlabooh support features of drumkit formats:
 
 
 | | Drumlabooh | Hydrogen | SFZ | 
-| -------- | ------- | ------- | 
+| | -------- | ------- | ------- | 
 | Max instruments  | 36 | 16 | ? |
