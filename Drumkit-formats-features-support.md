@@ -7,5 +7,5 @@
 How Drumlabooh support features of drumkit formats:
 
 
-| Format | Max instruments  | Max layers/instrument| Hihats auto mute | Round robin/Random | Note mapping |
-| -------- | ------- | ------- | ------- | ------- | ------- |
+| * | Drumlabooh | Hydrogen | SFZ | 
+| -------- | ------- | ------- | ------- | 
