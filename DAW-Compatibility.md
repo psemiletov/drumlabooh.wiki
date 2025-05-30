@@ -19,12 +19,10 @@
 
 ## Windows 10 64 bit
 
-Bitwig Studio 5.2 - VST3i Stereo (OK, plays started from C1 at pianoroll)
-
-Cakewalk Sonar 2025.02 - VST3i Stereo(OK, notes started from C3 at pianoroll), VST3i Multi (OK)
-
-Cubase 14 - VSTi Stereo (OK, notes started from C1 at pianoroll), VST3i Multi (OK)
-
-FL Studio 2024 - VST3i Stereo (OK, 9.1.0, start from C3 at piano roll), VST3i Multi (load and play)
-
-Studio One Pro 7.1 - VST3i Stereo (start from C1 at piano roll)
+| DAW    | VST3i  | VST3i multi| First note |
+| -------- | ------- | ------- | ------- |
+| Bitwig Studio 5.2 | OK | ? | C1 at pianoroll |
+| Cakewalk Sonar 2025.02 | OK | C3 |
+| Cubase 14 | OK | OK | C1 |
+| FL Studio 2024 | OK | OK | C3 |
+| Studio One Pro 7.1 | OK | ? | C1 at piano roll |
