@@ -1,6 +1,6 @@
 How Drumlabooh support features of drumkit formats:
 
-| * | Drumlabooh | Hydrogen | SFZ | 
+| Feature | Drumlabooh | Hydrogen | SFZ | 
 | -------- | ------- | ------- | ------- | 
 | Max instruments | 36 | 36 | 36 | 
 | Max layers per instrument | 128 | 16 | 128 | 
