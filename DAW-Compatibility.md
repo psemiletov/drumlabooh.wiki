@@ -13,9 +13,9 @@
 ## Windows 7 64 bit
 
 | DAW    | VST3i  | VST3i multi| First note |
-| -------- | ------- | -------  ------- |
+| -------- | ------- | ------- | ------- |
 |FL Studio 2024 | OK | OK | C3 at piano roll |
-| Reaper | OK | OK | C3 at piano roll|
+| Reaper | OK | OK | C3 at piano roll |
 
 ## Windows 10 64 bit
 
