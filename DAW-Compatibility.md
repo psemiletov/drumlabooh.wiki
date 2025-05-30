@@ -1,6 +1,6 @@
 ## Linux
 
-| DAW    | VST3i  | VST3i multi| LV2 | LV2 multi |
+| DAW    | VST3i  | VST3i multi| LV2 | LV2 multi | 
 | -------- | ------- | ------- | ------- | ------- |
 | Reaper (X11, Wayland) | OK | OK | OK (No automation!) | OK |             
 | Ardour (X11, Wayland) | OK | OK | OK | OK | 
@@ -8,7 +8,7 @@
 | Muse4 (X11) | ? | ? | OK | ? |
 | Muse4 (Wayland) | ? | ? | ? | ? |
 | Qtractor | OK | ? | OK | ? |
-| Bitwig - LV2 (OK) | ? | OK | OK | //start from C1 on pianoroll
+| Bitwig | (OK) | ? | OK | OK |  //start from C1 on pianoroll
 
 ## Windows 7 64 bit
 
