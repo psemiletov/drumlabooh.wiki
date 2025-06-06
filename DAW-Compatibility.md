@@ -25,4 +25,5 @@
 | Cakewalk Sonar 2025.02 | OK | C3 |
 | Cubase 14 | OK | OK | C1 |
 | FL Studio 2024 | OK | OK | C3 |
+| Samplitude Pro X8 Suite 19 | OK | ? | ? |
 | Studio One Pro 7.1 | OK | ? | C1 |
